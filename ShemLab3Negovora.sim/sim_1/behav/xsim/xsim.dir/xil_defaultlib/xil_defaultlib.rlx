@@ -1,0 +1,13 @@
+0.7
+2020.2
+Oct 14 2022
+05:20:55
+D:/ProgrammerWorks/VivadoProject/ShemLab3Negovora/ShemLab3Negovora.sim/sim_1/behav/xsim/glbl.v,1665704903,verilog,,,,glbl,,,,,,,,
+D:/ProgrammerWorks/VivadoProject/ShemLab3Negovora/ShemLab3Negovora.srcs/sim_1/new/testbench.v,1738058427,verilog,,,,testbench,,,,,,,,
+D:/ProgrammerWorks/VivadoProject/ShemLab3Negovora/ShemLab3Negovora.srcs/sources_1/new/PS2.v,1738057824,verilog,,D:/ProgrammerWorks/VivadoProject/ShemLab3Negovora/ShemLab3Negovora.srcs/sources_1/new/PS2_DC.v,,PS2,,,,,,,,
+D:/ProgrammerWorks/VivadoProject/ShemLab3Negovora/ShemLab3Negovora.srcs/sources_1/new/PS2_DC.v,1738057502,verilog,,D:/ProgrammerWorks/VivadoProject/ShemLab3Negovora/ShemLab3Negovora.srcs/sources_1/new/PS2_Manager.v,,PS2_DC,,,,,,,,
+D:/ProgrammerWorks/VivadoProject/ShemLab3Negovora/ShemLab3Negovora.srcs/sources_1/new/PS2_Manager.v,1738057808,verilog,,D:/ProgrammerWorks/VivadoProject/ShemLab3Negovora/ShemLab3Negovora.srcs/sources_1/new/SevenSegmentLED.v,,PS2_Manager,,,,,,,,
+D:/ProgrammerWorks/VivadoProject/ShemLab3Negovora/ShemLab3Negovora.srcs/sources_1/new/SevenSegmentLED.v,1738057481,verilog,,D:/ProgrammerWorks/VivadoProject/ShemLab3Negovora/ShemLab3Negovora.srcs/sources_1/new/algor.v,,SevenSegmentLED,,,,,,,,
+D:/ProgrammerWorks/VivadoProject/ShemLab3Negovora/ShemLab3Negovora.srcs/sources_1/new/algor.v,1738058282,verilog,,D:/ProgrammerWorks/VivadoProject/ShemLab3Negovora/ShemLab3Negovora.srcs/sources_1/new/clk_divider.v,,algor,,,,,,,,
+D:/ProgrammerWorks/VivadoProject/ShemLab3Negovora/ShemLab3Negovora.srcs/sources_1/new/clk_divider.v,1738057461,verilog,,D:/ProgrammerWorks/VivadoProject/ShemLab3Negovora/ShemLab3Negovora.srcs/sources_1/new/main.v,,clk_divider,,,,,,,,
+D:/ProgrammerWorks/VivadoProject/ShemLab3Negovora/ShemLab3Negovora.srcs/sources_1/new/main.v,1738058900,verilog,,D:/ProgrammerWorks/VivadoProject/ShemLab3Negovora/ShemLab3Negovora.srcs/sim_1/new/testbench.v,,main,,,,,,,,
